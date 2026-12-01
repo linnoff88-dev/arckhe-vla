@@ -2,6 +2,7 @@
 
 <html class="dark" lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Module 1.5 — Hardware: Cobots, Humanoids, and Platforms | VLA Course</title>
@@ -16,7 +17,7 @@
                 extend: {
                     colors: {
                         dark: { 600:'#374151', 700:'#1f2937', 800:'#1a1a2e', 900:'#111827' },
-                        primary: '#f59e0b'
+                        primary: '#6C67BD'
                     }
                 }
             }
@@ -52,14 +53,14 @@
         html:not(.dark) .border-red-500\/30 { border-color: rgba(220, 38, 38, 0.25); }
         html:not(.dark) .hover\:border-emerald-500\/50:hover { border-color: rgba(5, 150, 105, 0.4); }
         html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-        html:not(.dark) .text-primary { color: #a16207; }
-        html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
-        html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.25); }
-        html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
-        html:not(.dark) .text-sky-400 { color: #0369a1; }
-        html:not(.dark) .text-yellow-400 { color: #a16207; }
+        html:not(.dark) .text-primary { color: #6C67BD; }
+        html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
+        html:not(.dark) .border-primary\/30 { border-color: rgba(108, 103, 189, 0.35); }
+        html:not(.dark) .border-primary\/40 { border-color: rgba(108, 103, 189, 0.35); }
+        html:not(.dark) .text-sky-400 { color: #697B93; }
+        html:not(.dark) .text-yellow-400 { color: #6C67BD; }
         html:not(.dark) .text-red-400 { color: #dc2626; }
-        html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
+        html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
         html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
         html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
         .dark .border-dark-600 { border-color: #374151; }
@@ -71,8 +72,9 @@
           .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
         }
     </style>
-<link href="https://linnoff88-dev.github.io/arckhe-vla/curso/trilha1/modulo-1-5.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-vla/en/curso/trilha1/modulo-1-5.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-vla/es/curso/trilha1/modulo-1-5.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-1-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha1/modulo-1-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-vla/curso/trilha1/modulo-1-5.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-vla/en/curso/trilha1/modulo-1-5.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-vla/es/curso/trilha1/modulo-1-5.html" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="modulo-1-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../../../es/curso/trilha1/modulo-1-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
 <!-- NAV -->
 <nav class="fixed top-0 w-full bg-dark-900/95 backdrop-blur border-b border-dark-600 z-50">
 <div class="max-w-6xl mx-auto px-4 h-14 flex items-center justify-between">
@@ -138,13 +140,13 @@
 <stop offset="0" stop-color="#34d399"></stop><stop offset="1" stop-color="#10b981"></stop>
 </lineargradient>
 <lineargradient id="m15-grad-c" x1="0" x2="1" y1="0" y2="1">
-<stop offset="0" stop-color="#38bdf8"></stop><stop offset="1" stop-color="#0ea5e9"></stop>
+<stop offset="0" stop-color="#697B93"></stop><stop offset="1" stop-color="#0ea5e9"></stop>
 </lineargradient>
 <filter height="180%" id="m15-glow" width="180%" x="-40%" y="-40%">
 <fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge>
 </filter>
 <marker id="m15-ah" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#34d399"></path></marker>
-<marker id="m15-ahc" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker>
+<marker id="m15-ahc" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"></path></marker>
 </defs>
 <rect fill="url(#m15-grid)" height="260" width="760"></rect>
 <!-- Title -->
@@ -166,15 +168,15 @@
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="457" y="96">SO-100 · Koch · ALOHA</text>
 <text fill="#6b7280" font-family="Inter,sans-serif" font-size="8.5" text-anchor="middle" x="457" y="111">leader-follower · LeRobot</text>
 <!-- Sensores -->
-<rect fill="#0e2018" height="70" rx="12" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="2" width="175" x="555" y="55"></rect>
-<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="12" font-weight="600" text-anchor="middle" x="642" y="80">Sensors</text>
+<rect fill="#0e2018" height="70" rx="12" stroke="#697B93" stroke-opacity="0.5" stroke-width="2" width="175" x="555" y="55"></rect>
+<text fill="#697B93" font-family="Inter,sans-serif" font-size="12" font-weight="600" text-anchor="middle" x="642" y="80">Sensors</text>
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="642" y="96">RGB-D · force/torque · tactile</text>
 <text fill="#6b7280" font-family="Inter,sans-serif" font-size="8.5" text-anchor="middle" x="642" y="111">perceptual input to the VLA</text>
 <!-- Arrows converging to VLA node -->
 <path d="M107,128 C107,175 310,190 310,200" fill="none" marker-end="url(#m15-ah)" stroke="#34d399" stroke-opacity="0.45" stroke-width="1.8"></path>
 <path d="M282,128 C282,170 330,185 350,200" fill="none" marker-end="url(#m15-ah)" stroke="#34d399" stroke-opacity="0.45" stroke-width="1.8"></path>
 <path d="M457,128 C457,170 420,185 400,200" fill="none" marker-end="url(#m15-ah)" stroke="#34d399" stroke-opacity="0.45" stroke-width="1.8"></path>
-<path d="M642,128 C642,175 450,190 430,200" fill="none" marker-end="url(#m15-ahc)" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.8"></path>
+<path d="M642,128 C642,175 450,190 430,200" fill="none" marker-end="url(#m15-ahc)" stroke="#697B93" stroke-opacity="0.45" stroke-width="1.8"></path>
 <!-- VLA node (hero, with glow) -->
 <g filter="url(#m15-glow)">
 <rect fill="#0e2018" height="48" rx="14" stroke="url(#m15-grad)" stroke-width="2.5" width="220" x="270" y="200"></rect>
@@ -353,7 +355,7 @@
 <fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge>
 </filter>
 <marker id="m15b-ah" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#34d399"></path></marker>
-<marker id="m15b-ahc" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker>
+<marker id="m15b-ahc" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"></path></marker>
 </defs>
 <rect fill="url(#m15b-grid)" height="190" width="760"></rect>
 <!-- Sensor nodes -->
@@ -363,13 +365,13 @@
 <rect fill="#0e2018" height="55" rx="11" stroke="#34d399" stroke-opacity="0.6" stroke-width="2" width="160" x="300" y="30"></rect>
 <text fill="#34d399" font-family="Inter,sans-serif" font-size="12" font-weight="600" text-anchor="middle" x="380" y="54">Force/Torque</text>
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="380" y="72">wrist · impedance</text>
-<rect fill="#0e1b26" height="55" rx="11" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="2" width="160" x="570" y="30"></rect>
-<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="12" font-weight="600" text-anchor="middle" x="650" y="54">Tactile</text>
+<rect fill="#0e1b26" height="55" rx="11" stroke="#697B93" stroke-opacity="0.55" stroke-width="2" width="160" x="570" y="30"></rect>
+<text fill="#697B93" font-family="Inter,sans-serif" font-size="12" font-weight="600" text-anchor="middle" x="650" y="54">Tactile</text>
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="650" y="72">GelSight · DIGIT</text>
 <!-- Arrows to VLA input -->
 <path d="M110,88 C110,130 310,142 340,152" fill="none" marker-end="url(#m15b-ah)" stroke="#34d399" stroke-opacity="0.45" stroke-width="1.8"></path>
 <path d="M380,88 L380,148" fill="none" marker-end="url(#m15b-ah)" stroke="#34d399" stroke-opacity="0.45" stroke-width="1.8"></path>
-<path d="M650,88 C650,130 450,142 420,152" fill="none" marker-end="url(#m15b-ahc)" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.8"></path>
+<path d="M650,88 C650,130 450,142 420,152" fill="none" marker-end="url(#m15b-ahc)" stroke="#697B93" stroke-opacity="0.45" stroke-width="1.8"></path>
 <!-- VLA input node -->
 <g filter="url(#m15b-glow)">
 <rect fill="#0e2018" height="28" rx="10" stroke="url(#m15b-grad)" stroke-width="2" width="220" x="270" y="152"></rect>
